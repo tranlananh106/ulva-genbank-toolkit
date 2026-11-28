@@ -1,4 +1,4 @@
-# Ulva GenBank Toolkit
+# Processing Genbank records
 
 A Python research script for extracting metadata and DNA sequences from downloaded GenBank records.
 
