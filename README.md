@@ -17,7 +17,7 @@ The original GenBank processing script was developed in 2018 and contributed to 
 
 These workflows help organize sequence data and specimen information while reducing repetitive manual editing.
 
-The GenBank submission script was also used to prepare > 200 sequence submissions for two studies:
+The GenBank submission script was also used to prepare > 200 specimens (~ 600 sequence submissions for all 3 genes) for two studies:
 
 - [*Genetic insights into species diversity and taxonomy of Ulva (Ulvales, Chlorophyta) in coastal Korea*](https://doi.org/10.4490/algae.2026.41.3.3).
 - [*Molecular assessment of Ulva (Ulvales, Chlorophyta) diversity in Vietnam including the new species U. vietnamensis*](https://doi.org/10.1111/pre.12507).
