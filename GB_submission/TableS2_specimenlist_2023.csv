@@ -1,0 +1,131 @@
+ID,Species,Herbarium,Note_ecology,Alternative code,Year,Month,Day,Locality,Locality_note,Country,Ocean,Latitude,Longitude,TuA,tufA GB,rbcL,rbcL GB,ITS
+JNU0705,Ulva lacinulata,x,,,2023,6,13,"Iho Taewoo, Jeju-do station 2, South Korea",,,,33.498488,126.448528,x,,x,x,
+JNU0797,Ulva linza,,,2023-02-08-10a,2023,2,8,"Namildae, Sacheon-si, Gyeongsangram-do, South Korea",,,,34.926364,128.082314,x,,,,
+JNU0798,Ulva linza,,,2023-02-08-10b,2023,2,8,"Namildae, Sacheon-si, Gyeongsangram-do, South Korea",,,,34.926364,128.082314,x,,,,
+JNU0799,Ulva australis,,,2023-02-08-12a,2023,2,8,"Namildae, Sacheon-si, Gyeongsangram-do, South Korea",,,,34.926364,128.082314,,,x,x,x
+JNU0800,Ulva australis,,,2023-02-08-12,2023,2,8,"Namildae, Sacheon-si, Gyeongsangram-do",,,,34.926364,128.082314,,,u. australis,,x
+JNU0801,Ulva australis,,,2023-02-08-12,2023,2,8,"Namildae, Sacheon-si, Gyeongsangram-do, South Korea",,,,34.926364,128.082314,,,x,x,x
+JNU0803,Ulva australis,,,2023-02-08-12,2023,2,8,"Namildae, Sacheon-si, Gyeongsangram-do, South Korea",,,,34.926364,128.082314,,,x,x,x
+JNU0804,Ulva australis,,,2023-02-08-12,2023,2,8,"Namildae, Sacheon-si, Gyeongsangram-do, South Korea",,,,34.926364,128.082314,,,x,x,x
+JNU0805,Ulva australis,,,2023-02-08-13,2023,2,8,"Namildae, Sacheon-si, Gyeongsangram-do, South Korea",,,,34.926364,128.082314,x,,x,x,x
+JNU0806,Ulva californica,,,2023-02-09-13,2023,2,9,"Goljanghang, Uljin-gun, Gyeongbuk, South Korea",,,,36.892438,129.419125,x,,x,x,x
+JNU0807,Ulva californica,,,2023-02-09-13,2023,2,9,"Goljanghang, Uljin-gun, Gyeongbuk, South Korea",,,,36.892438,129.419125,x,,,,x
+JNU0808,Ulva linza,,,2023-02-09-13,2023,2,9,"Goljanghang, Uljin-gun, Gyeongbuk, South Korea",,,,36.892438,129.419125,x,,x,x,x
+JNU0809,Ulva linza,,,2023-02-09-14,2023,2,9,"Goljanghang, Uljin-gun, Gyeongbuk, South Korea",,,,36.892438,129.419125,x,,x,x,x
+JNU0810,Ulva linza,,,2023-02-09-14,2023,2,9,"Goljanghang, Uljin-gun, Gyeongbuk, South Korea",,,,36.892438,129.419125,,,x,x,x
+JNU0811,Ulva linza,,,2023-02-09-14,2023,2,9,"Goljanghang, Uljin-gun, Gyeongbuk, South Korea",,,,36.892438,129.419125,x,,x,x,x
+JNU0812,Ulva linza,,,2023-04-20-02,2023,4,20,"Naksanhang, Yangyang, Gangwon-do, South Korea",,,,38.121111,128.632635,x,,x,x,x
+JNU0813,Ulva linza,,,2023-04-20-02,2023,4,20,"Naksanhang, Yangyang, Gangwon-do, South Korea",,,,38.121111,128.632635,x,,,,x
+JNU0814,Ulva lacinulata,,,2023-04-18-09,2023,4,18,"Naksanhang, Yangyang, Gangwon-do, South Korea",,,,38.121111,128.632635,,,x,x,x
+JNU0815,Ulva australis,,,2023-04-18-09,2023,4,18,"Naksanhang, Yangyang, Gangwon-do, South Korea",,,,38.121111,128.632635,,,x,x,x
+JNU0816,Ulva australis,,,2023-06-05-10,2023,6,5,"Jeonheuldong, Udo, Jeju-do, South Korea",,,,33.500073,126.943319,x,,x,x,x
+JNU0817,Ulva australis,,,2023-06-05-10,2023,6,5,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,,,x
+JNU0819,Ulva partita,,,2023-03-15-46,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,x,x,x
+JNU0820,Ulva compressa,,,2023-03-15-46,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,x,x,x
+JNU0821,Ulva compressa,,,2023-03-15-25,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,,,x
+JNU0822,Ulva compressa,,,2023-03-15-25,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,x,x,x
+JNU0823,Ulva compressa,,,2023-03-15-25,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,,,x
+JNU0824,Ulva linza,,,2023-03-15-10,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,linza,,x
+JNU0825,Ulva linza,,,2023-03-15-10,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,,,x
+JNU0826,Ulva linza,,,2023-03-15-10,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,x,x,x
+JNU0827,Ulva linza,,,2023-03-15-8,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,x,x,x
+JNU0828,Ulva lacinulata,,,2023-03-15-8,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,x,x,x
+JNU0829,Ulva linza,,,2023-03-15-8,2023,3,15,"Daejin-1-ri, Yeongdeok, Gyeongsangbuk-do, South Korea",,,,36.557702,129.435528,x,,,,x
+JNU0830,Ulva linza,,,2023-05-23-29,2023,5,23,"Namyang Beach, Ulleungdo, GyeongSangbuk-do, South Korea",,,,37.465695,130.837387,,,x,x,x
+JNU0831,Ulva australis,,,2023-05-22-20,2023,5,22,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,,,x,x,x
+JNU0832,Ulva australis,,,2023-05-22-20,2023,5,22,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,,,u. australis,,x
+JNU0833,Ulva australis,,,2023-05-22-20,2023,5,22,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,,,x,x,
+JNU0834,Ulva partita,,,2023-05-22-13,2023,5,22,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,x,,x,x,x
+JNU0835,Ulva partita,,,2023-05-22-13,2023,5,22,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,,,U. partita,,x
+JNU0836,Ulva linza,,,2023-05-22-12,2023,5,22,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,x,,x,x,x
+JNU0837,Ulva compressa,,,2023-05-22-12,2023,5,22,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,x,,x,x,x
+JNU0838,Ulva australis,,,2021-05-21-08,2021,5,21,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,,,,,x
+JNU0839,Ulva australis,,,2021-05-21-08,2021,5,21,"Tonggumi, Ulleungdo, Gyeongsungbuk-do, South Korea",,,,37.460098,130.86116,x,,x,x,x
+JNU0842,Ulva australis,x,,2021-05-26,2021,5,26,"Hansuri, Hallim-eup, Jeju-do, Jeju-si, South Korea",,,,33.423392,126.259981,,,,,x
+JNU0843,Ulva australis,x,,2021-05-26,2021,5,26,"Hansuri, Hallim-eup, Jeju-do, Jeju-si, South Korea",,,,33.423392,126.259981,x,,x,x,x
+JNU0844,Ulva tanneri,x,,2021-04-26,2021,4,26,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,,,,,x
+JNU0845,Ulva australis,x,,2021-03-29,2021,3,29,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0846,Ulva australis,x,,2021-03-29,2021,3,29,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,,,x
+JNU0847,Ulva australis,x,,2021-03-29,2021,3,29,"Jongdalri, Gujwa-eup, Jeju-do, Jeju-si, South Korea",,,,33.495833,126.910278,x,,,,x
+JNU0848,Ulva australis,x,,2021-03-29,2021,3,29,"Jongdalri, Gujwa-eup, Jeju-do, Jeju-si, South Korea",,,,33.495833,126.910278,,,,,x
+JNU0849,Ulva australis,x,,2021-04-26,2021,4,26,"Seopjikoji, Seogwipo, Jeju-si, South Korea",,,,33.434722,126.926944,,,x,x,x
+JNU0850,Ulva australis,x,,2021-04-26,2021,4,26,"Seongsan, Jeju-do, Jeju-si, South Korea",,,,33.4625,126.938611,,,,,x
+JNU0851,Ulva australis,x,,2021-04-26,2021,4,26,"Seongsan, Jeju-do, Jeju-si, South Korea",,,,33.4625,126.938611,x,,,,
+JNU0852,Ulva australis,x,,2021-04-26,2021,4,26,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,,,x,x,
+JNU0853,Ulva australis,x,,2021-04-26,2021,4,26,"Jongdalri, Gujwa-eup, Jeju-do, Jeju-si, South Korea",,,,33.495833,126.910278,,,u. australis,,x
+JNU0856,Ulva conglobata,x,,2021-03-29,2021,3,29,"Seopjikoji, Seogwipo, Jeju-si, South Korea",,,,33.434722,126.926944,,,,,x
+JNU0857,Ulva australis,x,,2021-03-29,2021,3,29,"Seongsan, Jeju-do, Jeju-si, South Korea",,,,33.4625,126.938611,x,,,,x
+JNU0858,Ulva australis,x,,2021-04-27,2021,4,27,"Biyangdo, Jeju-do, Jeju-si, South Korea",,,,33.404722,126.228889,x,,,,
+JNU0859,Ulva australis,x,,2021-04-27,2021,4,27,"Biyangdo, Jeju-do, Jeju-si, South Korea",,,,33.404722,126.228889,,,,,x
+JNU0860,Ulva adhaerens,x,,2022-04-09,2022,4,9,"Sinyanghang, Jeju-do, Jeju-si, South Korea",,,,33.428333,126.916944,,,,,x
+JNU0864,Ulva australis,x,intetidal,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,,,,,x
+JNU0865,Ulva partita,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,U. partita,,x
+JNU0866,Ulva australis,,intetidal,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,,,,,x
+JNU0867,Ulva australis,,intetidal,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0868,Ulva australis,,intetidal,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,,,x
+JNU0871,Ulva conglobata,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0872,Ulva australis,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,,,x
+JNU0873,Ulva australis,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0874,Ulva australis,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0875,Ulva torta,,attached on rope,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0876,Ulva partita,,attached on Ishige with U. ohnoi,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0877,Ulva partita,,attached on Laurencia with U. ohnoi,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,,,x
+JNU0878,Ulva partita,,"attached on rope, Laurencia, Hypnea with U. ohnoi",2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,U. partita,,x
+JNU0879,Ulva australis,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,,,x
+JNU0880,Ulva australis,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0881,Ulva australis,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,u. australis,,x
+JNU0882,Ulva australis,,,2023-07-15,2023,7,15,"Hadori, Jeju-do, Jeju-si, South Korea",,,,33.521613,126.90261,x,,x,x,x
+JNU0884,Umbraulva japonica,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,Um,,Um,,
+JNU0885,Ulva arasakii,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,,,x,x,x
+JNU0886,Ulva arasakii,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,x,,x,x,x
+JNU0887,Ulva arasakii,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,x,,x,x,x
+JNU0888,Ulva australis,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,x,,x,x,
+JNU0890,Umbraulva japonica,,,2023-07-14,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,Um,,Um,,
+JNU0891,Umbraulva japonica,,,2023-07-15,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,Um,,,,
+JNU0892,Ulva arasakii,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,x,,x,x,x
+JNU0893,Ulva arasakii,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,x,,,,x
+JNU0894,Ulva arasakii,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,x,,x,x,x
+JNU0895,Ulva lacinulata,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,x,,x,x,x
+JNU0896,Ulva australis,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.497571,126.933694,x,,,,x
+JNU0897,Ulva iliohaha,,,2023-07-13,2023,7,13,"Udo chanel, Jeju-do, Jeju-si, South Korea",,,,33.500833,126.940833,,,x,x,x
+JNU0898,Ulva australis,x,,2021-04-27,2021,4,27,"Biyangdo, Jeju-do, Jeju-si, South Korea",,,,33.404722,126.228889,,,x,x,
+JNU0899,Ulva partita,x,,2023-07-20,2023,7,20,"Deungdae Fishing Park, Tongyeong-si, Gyeongsangnam-do, South Korea",,,,34.810556,128.441123,x,,,,
+JNU0900,Ulva aragoensis,x,atached on rock,2023-07-20,2023,7,20,"Deungdae Fishing Park, Tongyeong-si, Gyeongsangnam-do, South Korea",,,,34.810556,128.441123,x,,,,
+JNU0901,Ulva linza,x,,2023-07-20,2023,7,20,"Deungdae Fishing Park, Tongyeong-si, Gyeongsangnam-do, South Korea",,,,34.810556,128.441123,x,,x,x,
+JNU0902,Ulva australis,x,,2023-07-20,2023,7,20,"Deungdae Fishing Park, Tongyeong-si, Gyeongsangnam-do, South Korea",,,,34.810556,128.441123,x,,u. australis,,x
+JNU0903,Ulva linza,x,living on sandy rock together with U. partita,2023-07-20,2023,7,20,"Deungdae Fishing Park, Tongyeong-si, Gyeongsangnam-do, South Korea",,,,34.810556,128.441123,x,,u. linza,,
+JNU0904,Ulva partita,x,,2023-07-20,2023,7,20,"Deungdae Fishing Park, Tongyeong-si, Gyeongsangnam-do, South Korea",,,,34.810556,128.441123,x,,x,x,
+JNU0905,Ulva partita,x,,2023-07-20,2023,7,20,"Deungdae Fishing Park, Tongyeong-si, Gyeongsangnam-do, South Korea",,,,34.810556,128.441123,x,,,,
+JNU0906,Ulva lacinulata,x,,2023-07-20,2023,7,20,"Deungdae Fishing Park, Tongyeong-si, Gyeongsangnam-do, South Korea",,,,34.810556,128.441123,,,u. lacinulata,,x
+JNU0907,Ulva partita,x,,2023-07-20,2023,7,20,"Dalahang Port, Tongyeong-si, Gyeongsang-nam-do, South Korea",,,,34.767737,128.405208,x,,x,x,
+JNU0908,Ulva linza,x,,2023-07-20,2023,7,20,"Dalahang Port, Tongyeong-si, Gyeongsang-nam-do, South Korea",,,,34.767737,128.405208,,,x,x,
+JNU0909,Ulva australis,x,,2023-07-20,2023,7,20,"Dalahang Port, Tongyeong-si, Gyeongsang-nam-do, South Korea",,,,34.767737,128.405208,x,,x,x,
+JNU0912,Ulva aragoensis,,,2023-07-21,2023,7,21,"Yeochamongdol beach, Geoje-si, Gyeongsangnam-do, South Korea",,,,34.713622,128.62569,x,,x,x,x
+JNU0913,Ulva aragoensis,,,2023-07-21,2023,7,21,"Yeochamongdol beach, Geoje-si, Gyeongsangnam-do, South Korea",,,,34.713622,128.62569,,,x,x,
+JNU0914,Ulva aragoensis,,,2023-07-21,2023,7,21,"Yeochamongdol beach, Geoje-si, Gyeongsangnam-do, South Korea",,,,34.713622,128.62569,x,,x,x,
+JNU0915,Ulva australis,,,2023-07-22,2023,7,21,"Yeochamongdol beach, Geoje-si, Gyeongsangnam-do, South Korea",,,,34.713622,128.62569,,,x,x,x
+JNU0918,Ulva aragoensis,,,2023-07-21,2023,7,21,"Yeochamongdol beach, Geoje-si, Gyeongsangnam-do, South Korea",,,,34.713622,128.62569,x,,x,x,x
+JNU0919,Ulva linza,,,2023-07-21,2023,7,21,"Yeochamongdol beach, Geoje-si, Gyeongsangnam-do, South Korea",,,,34.713622,128.62569,x,,x,x,x
+JNU0920,Ulva arasakii,x,,2021-09-11-93,2021,9,11,"Chujado, Jeju-do, South Korea",,,,33.9625,126.288889,x,,u. arasakii,,x
+JNU0924,Ulva compressa,x,,2021-06-10-12,2021,6,10,"Saetbyeol beach, Taean, Chungcheongnam-do",,,,36.444722,126.333611,x,,,,
+JNU0925,Ulva australis,x,,2021-05-26-01,2021,5,26,"Hallim-eup, Hansuri, Jeju-do, South Korea",,,,33.423392,126.259981,,,x,x,
+U52_GD_SM_L_1,Ulva tanneri,,,2017-8-20,2017,8,20," Geumdeung, Geumdeung-ri, Hangyeong-myeon, Jeju-do, South Korea",,,,33.391219,126.232518,x,,x,x,
+51_GD_WT_D_19,Ulva californica,,,2017-12-22,2017,12,22," Geumdeung, Geumdeung-ri, Hangyeong-myeon, Jeju-do, South Korea",,,,33.391219,126.232519,x,,x,,
+44_GD_WT_L_12,Ulva adhaerens,,,2017-12-22,2017,12,22," Geumdeung, Geumdeung-ri, Hangyeong-myeon, Jeju-do, South Korea",,,,33.391219,126.23252,x,,,,
+45_GD_WT_L_13,Ulva adhaerens,,,2017-12-22,2017,12,22," Geumdeung, Geumdeung-ri, Hangyeong-myeon, Jeju-do, South Korea",,,,33.391219,126.232521,x,,,,
+37_GD_WT_L_5,Ulva torta,,,2017-12-22,2017,12,22," Geumdeung, Geumdeung-ri, Hangyeong-myeon, Jeju-do, South Korea",,,,33.391219,126.232522,x,,x,x,
+42_GD_WT_L_10,Ulva tanneri,,,2017-12-22,2017,12,22," Geumdeung, Geumdeung-ri, Hangyeong-myeon, Jeju-do, South Korea",,,,33.391219,126.232523,,,x,x,
+129_SY_SP_L_1,Ulva linza,,,2017-3-2,2017,3,2," Sinyang, Seopjikoji-ro, Seongsan-eup, Seogwipo-si, Jeju-do, South Korea",,,,33.43757,126.924494,,,x,x,
+75_PS_WT_L_18,Ulva linza,,,2018-1-7,2018,1,7," Pyoseon, Pyoseon-ri, Pyoseon-myeon, Seogwipo-si, Jeju-do",,,,33.320114,126.847033,,,x,x,
+JNU0932,Ulva compressa,,,2023-7-29,2023,7,29,"Hyeopjae beach, Hallim-ro, Hallim-eup, Jeju-si, Jeju-do, South Korea",,,,33.395222,126.236846,x,,x,x,x
+JNU0936,Ulva adhaerens,,,2023-7-31,2023,7,31,"Minsokhaean-ro, Pyoseon-myeon, Seogwipo-si, Jeju-do, South Korea",,,,33.309678,126.831639,x,,,,x
+JNU0937,Ulva ohnoi,,,2023-7-31,2023,7,31,"Minsokhaean-ro, Pyoseon-myeon, Seogwipo-si, Jeju-do, South Korea",,,,33.309678,126.831639,x,,x,x,x
+JNU0938,Ulva ohnoi,,,2023-7-31,2023,7,31,"Minsokhaean-ro, Pyoseon-myeon, Seogwipo-si, Jeju-do, South Korea",,,,33.309678,126.831639,x,,x,x,x
+77_PS_WT_L_20,Ulva californica,,,2018-1-7,2018,1,7," Pyoseon, Pyoseon-ri, Pyoseon-myeon, Seogwipo-si, Jeju-do",,,,33.320114,126.847033,x - identical to U51_GD_WT_D_19,,x,x,
+U37_PS_SM_L_17,Ulva linza,,,2017-8-21,2017,8,21," Pyoseon, Pyoseon-ri, Pyoseon-myeon, Seogwipo-si, Jeju-do",,,,33.320114,126.847033,x - identical to JNU0825,,x,x,
+U38_PS_SM_L_18,Ulva linza,,,2017-8-21,2017,8,21," Pyoseon, Pyoseon-ri, Pyoseon-myeon, Seogwipo-si, Jeju-do",,,,33.320114,126.847033,x - identical to JNU0826,,x,x,
+56_GD_WT_D_24,Ulva californica,,,2017-12-22,2017,12,22," Geumdeung, Geumdeung-ri, Hangyeong-myeon, Jeju-do, South Korea",,,,,,x - identical to U51_GD_WT_D_19,,x,x,
+98_SY_WT_L_7,Umbraulva japonica,,,2018-1-2,2018,1,2," Sinyang, Seopjikoji-ro, Seongsan-eup, Seogwipo-si, Jeju-do, South Korea",,,,,,Um,,Um,,
+24_JD_WT_L_10,Umbraulva japonica,,,2017-12-27,2017,12,27,"Jongdalri, Gujwa-eup, Jeju-do, Jeju-si, South Korea",,,,33.495833,126.910278,Um,,Um,,
+25_JD_WT_L_11,Umbraulva japonica,,,2017-12-27,2017,12,27,"Jongdalri, Gujwa-eup, Jeju-do, Jeju-si, South Korea",,,,33.495833,126.910278,Um,,Um,,
+99_SY_WT_L_8,Umbraulva japonica,,,2018-1-2,2018,1,2," Sinyang, Seopjikoji-ro, Seongsan-eup, Seogwipo-si, Jeju-do, South Korea",,,,,,,,Um,,
